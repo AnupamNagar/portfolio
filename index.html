@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anupam Nagar | Software Engineer</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+    <div class="bg-effects">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <nav class="container">
+            <a href="#" class="logo">AN<span class="dot">.</span></a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <!-- NEW: Download Resume in Nav -->
+                <li><a href="Anupam_Nagar_Software_Engineer_Resume.pdf" class="nav-resume-btn" download><i
+                            class="fas fa-download"></i> Resume</a></li>
+                <!-- NEW: Theme Toggle -->
+                <li><button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme"><i
+                            class="fas fa-moon"></i></button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content reveal-left">
+                    <p class="greeting">Hi, I am</p>
+                    <h1 class="name">Anupam Nagar</h1>
+                    <h2 class="role">
+                        <!-- NEW: Typing Effect Container -->
+                        <span class="gradient-text type-effect" id="typewriter"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="bio">
+                        Building high-performance, scalable backend systems and robust full-stack applications to solve
+                        complex enterprise problems. Passionate about system design, microservices, and crafting
+                        reliable cloud-first architectures.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <!-- NEW: Download Resume secondary button -->
+                        <a href="Anupam_Nagar_Software_Engineer_Resume.pdf" download class="btn btn-secondary">
+                            <i class="fas fa-file-pdf"></i> Download Resume
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/" target="_blank" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/AnupamNagar/" target="_blank" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://leetcode.com/u/AnupamDhakad/" target="_blank" aria-label="LeetCode"
+                            class="leetcode-icon">LC</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal-right">
+                    <div class="glass-card header-glass">
+                        <div class="window-controls">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <pre><code><span class="keyword">class</span> <span class="classname">Anupam</span> <span class="keyword">extends</span> <span class="classname">SoftwareEngineer</span> {
+  <span class="keyword">constructor</span>() {
+    <span class="keyword">super</span>();
+    <span class="keyword">this</span>.<span class="property">focus</span> = <span class="string">'Scalable Backend Systems'</span>;
+    <span class="keyword">this</span>.<span class="property">tools</span> = [<span class="string">'Java'</span>, <span class="string">'Spring Boot'</span>, <span class="string">'Microservices'</span>];
+    <span class="keyword">this</span>.<span class="property">ds_algo</span> = <span class="string">'333+ LeetCode Solved'</span>;
+  }
+  
+  <span class="method">executeImpact</span>() {
+    <span class="keyword">return</span> <span class="keyword">this</span>.designScalableArchitecture();
+  }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#experience">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                    <p>Scroll Down</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section">
+            <div class="container">
+                <h2 class="section-title reveal-bottom"><span>Professional <span
+                            class="gradient-text">Experience</span></span></h2>
+
+                <div class="timeline">
+                    <div class="timeline-item reveal-bottom">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <h3>Software Engineer</h3>
+                                <span class="date"><i class="far fa-calendar-alt"></i> Jul 2024 – Present</span>
+                            </div>
+                            <h4 class="company">Kanerika Software Pvt Ltd <span>| Hyderabad, India</span></h4>
+                            <ul class="responsibilities">
+                                <li>Designed and developed end-to-end backend systems for an enterprise automation
+                                    platform to convert UiPath workflows to Microsoft Power Automate, reducing manual
+                                    effort by 90%.</li>
+                                <li>Built and owned high-performance, scalable microservices using Java, Spring Boot,
+                                    Hibernate, and REST APIs, handling full backend modules independently in an Agile
+                                    environment.</li>
+                                <li>Processed large-scale workflow data using a distributed cloud pipeline with Azure
+                                    Functions and Blob Storage, improving system scalability and reliability.</li>
+                                <li>Applied design patterns and OOP principles to build maintainable and extensible
+                                    backend systems while optimizing REST APIs for improved response time.</li>
+                                <li>Implemented centralized logging and monitoring using SLF4J and Logback, reducing
+                                    debugging and issue resolution time by 40%.</li>
+                                <li>Developed and maintained production-grade backend systems deployed on Microsoft
+                                    Azure Marketplace for global clients including TRAX, Coforge, and 2KTech.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title reveal-bottom"><span>Featured <span
+                            class="gradient-text">Projects</span></span></h2>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal-bottom">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <div class="project-icon"><i class="fas fa-bus"></i></div>
+                                <h3>Bus Tracking & On-Route Food Ordering</h3>
+                            </div>
+                            <p class="project-desc">
+                                Engineered a production-ready, scalable full-stack platform for real-time intercity bus
+                                tracking and on-route food ordering.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Designed microservice-based REST APIs using Spring Boot, Hibernate, and JPA.</li>
+                                <li>Integrated Google Maps API for live geolocation tracking and ETA prediction.</li>
+                                <li>Implemented Redis caching and optimized PostgreSQL queries for real-time data
+                                    efficiency.</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>Java</span><span>Spring
+                                    Boot</span><span>React.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Redis</span>
+                            </div>
+
+
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal-bottom" style="transition-delay: 0.1s;">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <div class="project-icon"><i class="fas fa-paw"></i></div>
+                                <h3>Pet Marketplace Platform</h3>
+                            </div>
+                            <p class="project-desc">
+                                Designed and developed a scalable full-stack marketplace platform supporting
+                                commission-based transactions for buying and selling pets.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Architected a microservices-based backend (users, listings, appointments, reviews).
+                                </li>
+                                <li>Implemented JWT-based authentication with role-based access control.</li>
+                                <li>Integrated Apache Kafka for asynchronous event-driven communication.</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>Java</span><span>Spring
+                                    Boot</span><span>Kafka</span><span>React.js</span><span>PostgreSQL</span><span>JWT</span>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title reveal-bottom"><span>Technical <span
+                            class="gradient-text">Arsenal</span></span></h2>
+
+                <div class="skills-grid">
+                    <div class="skill-category glass-card reveal-bottom">
+                        <div class="category-icon"><i class="fas fa-code"></i></div>
+                        <h3>Languages</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Java (8/11/17)</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">C/C++</span>
+                            <span class="tag">Python</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal-bottom">
+                        <div class="category-icon"><i class="fas fa-server"></i></div>
+                        <h3>Backend & Frameworks</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Spring Boot</span>
+                            <span class="tag">Spring MVC</span>
+                            <span class="tag">Hibernate / JPA</span>
+                            <span class="tag">REST APIs</span>
+                            <span class="tag">Microservices</span>
+                            <span class="tag">JWT Auth</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal-bottom">
+                        <div class="category-icon"><i class="fas fa-database"></i></div>
+                        <h3>Data & Cloud</h3>
+                        <div class="skill-tags">
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Redis</span>
+                            <span class="tag">Apache Kafka</span>
+                            <span class="tag">Microsoft Azure</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal-bottom">
+                        <div class="category-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Frontend</h3>
+                        <div class="skill-tags">
+                            <span class="tag">React.js</span>
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal-bottom">
+                        <div class="category-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Tools & Testing</h3>
+                        <div class="skill-tags">
+                            <span class="tag">Git</span>
+                            <span class="tag">Maven</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">CI/CD</span>
+                            <span class="tag">Postman</span>
+                            <span class="tag">JUnit</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-card reveal-bottom">
+                        <div class="category-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Core Concepts</h3>
+                        <div class="skill-tags">
+                            <span class="tag highlight">333+ LeetCode Solved</span>
+                            <span class="tag">DSA</span>
+                            <span class="tag">OOPs</span>
+                            <span class="tag">System Design (HLD/LLD)</span>
+                            <span class="tag">Multithreading</span>
+                            <span class="tag">Design Patterns</span>
+                            <span class="tag">Agile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Education Section -->
+        <section class="education section">
+            <div class="container">
+                <h2 class="section-title reveal-bottom"><span>Education <span class="gradient-text">&
+                            Background</span></span></h2>
+
+                <div class="edu-grid">
+                    <div class="edu-card glass-card reveal-left">
+                        <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="edu-details">
+                            <span class="year">2020 – 2024</span>
+                            <h3>M.B.M. University, Jodhpur</h3>
+                            <p class="degree">Bachelor of Engineering in Information Technology</p>
+                            <div class="score">CGPA: <span>8.54</span> / 10.00</div>
+                        </div>
+                    </div>
+
+                    <div class="edu-card glass-card reveal-right">
+                        <div class="edu-icon"><i class="fas fa-school"></i></div>
+                        <div class="edu-details">
+                            <span class="year">2019</span>
+                            <h3>Maa Bharti Sr. Sec. School, Kota</h3>
+                            <p class="degree">RBSE (Class 12th / 10th)</p>
+                            <div class="score">Percentage: <span>95.83%</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="contact-card glass-card reveal-bottom">
+                    <h2 class="section-title"><span>Let's <span class="gradient-text">Connect</span></span></h2>
+                    <p class="contact-subtitle">I'm currently looking for new opportunities. Whether you have a question
+                        or just want to say hi, I'll try my best to get back to you!</p>
+
+                    <div class="contact-info">
+                        <a href="mailto:anupamnagar721@gmail.com" class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <span>anupamnagar721@gmail.com</span>
+                        </a>
+                        <a href="tel:+918955688691" class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                            <span>+91 8955688691</span>
+                        </a>
+                    </div>
+
+                    <div class="social-links large">
+                        <a href="https://linkedin.com/in/" target="_blank" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/" target="_blank" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                    </div>
+
+                    <a href="mailto:anupamnagar721@gmail.com" class="btn btn-primary mt-4">Say Hello <i
+                            class="fas fa-paper-plane"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">AN<span class="dot">.</span></div>
+                <p>&copy; <span id="year"></span> Anupam Nagar. All rights reserved.</p>
+                <div class="footer-meta">
+                    <p>Designed and Built with <i class="fas fa-heart text-accent"></i></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
